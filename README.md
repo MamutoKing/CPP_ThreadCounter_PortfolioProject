@@ -1,8 +1,6 @@
 # CPP_ThreadCounter_PortfolioProject
 
-Portfolio Project:
-
-Part 1
+Portfolio Project:      Part 1
 
 For your Portfolio Project, you will demonstrate an understanding of the various concepts discussed in each module. 
 
