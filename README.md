@@ -14,6 +14,7 @@ One thread should count up to 20. Once thread one reaches 20, then a second thre
 
 For your created code, provide a detailed analysis of appropriate concepts that could impact your application.
 
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 Specifically, address:
 
@@ -23,7 +24,7 @@ Vulnerabilities exhibited with use of strings
 
 Security of the data types exhibited.
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 Pseudocode:
 
@@ -85,7 +86,7 @@ END MAIN
 
 END PROGRAM
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 Analysis Outline for Written Portion:
 
